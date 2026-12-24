@@ -11,7 +11,7 @@ const copy = {
     statusValue: 'In preparation',
     initials: 'P. K.',
     surname: 'Jadeja',
-    fullName: 'Shri Pravinsinhji Khimubha Jadeja',
+    fullName: 'Shri Pravinsinh Khimubha Jadeja',
     soon: ['Website', 'coming soon.'],
     body:
       'More than three decades of service in the Gujarat Police are being gathered from old files, press clippings and certificates. They will be published here shortly.',
@@ -38,7 +38,7 @@ const copy = {
     statusValue: 'તૈયારી ચાલુ છે',
     initials: 'પી. કે.',
     surname: 'જાડેજા',
-    fullName: 'શ્રી પ્રવિણસિંહજી ખીમુભા જાડેજા',
+    fullName: 'શ્રી પ્રવિણસિંહ ખીમુભા જાડેજા',
     soon: ['વેબસાઇટ', 'ટૂંક સમયમાં.'],
     body:
       'ગુજરાત પોલીસમાં ત્રણ દાયકાથી વધુ સેવાની વાતો જૂની ફાઇલો, અખબારી કટિંગ અને પ્રમાણપત્રોમાંથી એકઠી કરવામાં આવી રહી છે. ટૂંક સમયમાં તે અહીં પ્રકાશિત થશે.',
