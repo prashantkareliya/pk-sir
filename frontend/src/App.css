@@ -112,9 +112,9 @@
 /* Name: "P. K. Jadeja" on one line, one size, fully legible */
 .name {
   font-weight: 500;
-  font-size: clamp(2.1rem, min(4.6vw, 6.6vh), 4.2rem);
+  font-size: clamp(1.85rem, min(4vw, 5.8vh), 3.7rem);
   line-height: 1.05;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.02em;
 }
 
 .full-name {
@@ -395,7 +395,7 @@
   }
 
   .name {
-    font-size: clamp(1.9rem, min(8.6vw, 5.6vh), 3.4rem);
+    font-size: clamp(1.7rem, min(7.6vw, 5vh), 3rem);
   }
 
   .soon-lead {
@@ -515,7 +515,7 @@
   }
 
   .name {
-    font-size: clamp(1.6rem, 9vh, 3rem);
+    font-size: clamp(1.45rem, 8vh, 2.6rem);
   }
 
   .soon {
@@ -548,7 +548,7 @@
   }
 
   .name {
-    font-size: clamp(1.7rem, 5.4vh, 2.2rem);
+    font-size: clamp(1.5rem, 4.8vh, 1.95rem);
   }
 
   :lang(gu) .name {
