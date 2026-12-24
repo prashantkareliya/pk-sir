@@ -117,10 +117,6 @@
   letter-spacing: -0.015em;
 }
 
-.initials {
-  color: var(--red);
-}
-
 .full-name {
   margin-top: clamp(0.4rem, 1.4vh, 0.9rem);
   font-style: italic;

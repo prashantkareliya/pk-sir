@@ -14,7 +14,7 @@ const copy = {
     fullName: 'Shri Pravinsinhji Khimubha Jadeja',
     soon: ['Website', 'coming soon.'],
     body:
-      'Three decades of service in the Gujarat Police are being gathered from old files, press clippings and certificates. They will be published here shortly.',
+      'More than three decades of service in the Gujarat Police are being gathered from old files, press clippings and certificates. They will be published here shortly.',
     indexTitle: 'Contents of this file',
     index: [
       ['Service record', 'compiling'],
@@ -23,7 +23,7 @@ const copy = {
       ['Contact', 'opening soon'],
     ],
     facts: [
-      ['30+', 'years in the Gujarat Police'],
+      ['35+', 'years in the Gujarat Police'],
       ['104', 'awards & commendations'],
       ['2008', "President's Police Medal"],
     ],
@@ -41,7 +41,7 @@ const copy = {
     fullName: 'શ્રી પ્રવિણસિંહજી ખીમુભા જાડેજા',
     soon: ['વેબસાઇટ', 'ટૂંક સમયમાં.'],
     body:
-      'ગુજરાત પોલીસમાં ત્રણ દાયકાની સેવાની વાતો જૂની ફાઇલો, અખબારી કટિંગ અને પ્રમાણપત્રોમાંથી એકઠી કરવામાં આવી રહી છે. ટૂંક સમયમાં તે અહીં પ્રકાશિત થશે.',
+      'ગુજરાત પોલીસમાં ત્રણ દાયકાથી વધુ સેવાની વાતો જૂની ફાઇલો, અખબારી કટિંગ અને પ્રમાણપત્રોમાંથી એકઠી કરવામાં આવી રહી છે. ટૂંક સમયમાં તે અહીં પ્રકાશિત થશે.',
     indexTitle: 'આ ફાઇલમાં શું હશે',
     index: [
       ['સેવા કારકિર્દી', 'સંકલન ચાલુ'],
@@ -50,7 +50,7 @@ const copy = {
       ['સંપર્ક', 'ટૂંક સમયમાં'],
     ],
     facts: [
-      ['૩૦+', 'વર્ષ ગુજરાત પોલીસમાં'],
+      ['૩૫+', 'વર્ષ ગુજરાત પોલીસમાં'],
       ['૧૦૪', 'ઇનામો અને પ્રશંસાપત્રો'],
       ['૨૦૦૮', 'રાષ્ટ્રપતિ પોલીસ ચંદ્રક'],
     ],
